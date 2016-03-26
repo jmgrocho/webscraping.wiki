@@ -23,4 +23,4 @@ Extract MOD13Q1 time series values from points in a fusion table- 1x1:
 
 
 Presentations:
-[MTU Undergraduate Research Expo](http://i.imgur.com/bnocbgX.jpg)
+![MTU Undergraduate Research Expo](http://i.imgur.com/bnocbgX.jpg)
