@@ -1,11 +1,13 @@
 Welcome to the webscraping wiki!
 This repository contains the Python code used to web scrape Twitter and 
+...
 
 Here are links to Google Earth Engine code:
 
 
 
 Payout Locations:
+Google Fusion Table
 
 CHIRPS Data:  University of California - [Santa Barbara](http://chg.geog.ucsb.edu/data/chirps)
 
