@@ -9,7 +9,8 @@ Here are links to Google Earth Engine code:
 Payout Locations:
 Google Fusion Table
 
-CHIRPS Data:  [University of California - Santa Barbara](http://chg.geog.ucsb.edu/data/chirps)
+CHIRPS Data:  [University of California - Santa Barbara](http://chg.geog.ucsb.edu/data/chirps)  
+MODIS Data:  [NASA] (http://modis.gsfc.nasa.gov/data/)
 
 1x1, 3x3, and 5x5 kernels were used to calculate precipitation over time for these 86 locations.
 ![3x3 Kernel](http://i.imgur.com/VwmKDLU.png) ![3x3 Kernel](http://i.imgur.com/uY7qzsq.png) ![5x5 Kernel](http://i.imgur.com/CWXS8lc.png)
