@@ -21,11 +21,6 @@ Extract CHIRPS time series values from points in script - 5x5:
 
 
 
-Extract MOD13Q1 time series values from points in a fusion table- 1x1:
-[Google Earth Engine]
-
-
-
 
 Presentations:
 ![MTU Undergraduate Research Expo](http://i.imgur.com/bnocbgX.jpg)
