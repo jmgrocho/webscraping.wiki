@@ -14,7 +14,7 @@ Extract CHIRPS time series values from points in script - 3x3:
 [Google Earth Engine](https://code.earthengine.google.com/bb2a23825236d0ac3c90055b20badd04)
 
 Extract CHIRPS time series values from points in script - 5x5:
-[Google Earth Engine](https://code.earthengine.google.com/cb2432359a6f3d9a696e5ec2568ea6c9)
+[Google Earth Engine](https://code.earthengine.google.com/cfb24426cd8ad590de8956d93e19f4c1)
 
 1x1, 3x3, and 5x5 kernels were used to calculate precipitation over time for these 86 locations.
 ![3x3 Kernel](http://i.imgur.com/VwmKDLU.png) ![3x3 Kernel](http://i.imgur.com/uY7qzsq.png) ![5x5 Kernel](http://i.imgur.com/CWXS8lc.png)
