@@ -1,5 +1,5 @@
 Welcome to the webscraping wiki!
-This repository contains the [Python](https://www.python.org/download/releases/3.5.1/) code used to web scrape [Twitter](https://www.twiter.com) and [urbanfarming.org](http://www.urbanfarming.org) as well as links to analysis code in [Google Earth Engine](https://www.code.earthengine.google.com).   
+This repository contains the [Python](https://www.python.org/download/releases/3.5.1/) code used to web scrape [Twitter](https://www.twitter.com) and [urbanfarming.org](http://www.urbanfarming.org) as well as links to analysis code in [Google Earth Engine](https://www.code.earthengine.google.com).   
 ...  
 
 CHIRPS Data:  [University of California - Santa Barbara](http://chg.geog.ucsb.edu/data/chirps)  
