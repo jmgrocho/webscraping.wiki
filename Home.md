@@ -11,7 +11,7 @@ Extract CHIRPS time series values from points in script - 1x1:
 [Google Earth Engine](https://code.earthengine.google.com/8e29773e8c0a20ebd72e0c26d988bf36)
 
 Extract CHIRPS time series values from points in script - 3x3:
-[Google Earth Engine](https://code.earthengine.google.com/06100afe59e8fb8c11124cde72e912c6)
+[Google Earth Engine](https://code.earthengine.google.com/bb2a23825236d0ac3c90055b20badd04)
 
 Extract CHIRPS time series values from points in script - 5x5:
 [Google Earth Engine](https://code.earthengine.google.com/cb2432359a6f3d9a696e5ec2568ea6c9)
