@@ -8,7 +8,7 @@ MODIS Data:  [NASA] (http://modis.gsfc.nasa.gov/data/)
 Here are links to Google Earth Engine code:    
 
 Extract CHIRPS time series values from points in script - 1x1:
-[Google Earth Engine](https://code.earthengine.google.com/2c9be900c5c88ab4c2756f2d7fd9f49c)
+[Google Earth Engine](https://code.earthengine.google.com/490e28a6f5430f7331fb0e4f9e98769c)
 
 Extract CHIRPS time series values from points in script - 3x3:
 [Google Earth Engine](https://code.earthengine.google.com/06100afe59e8fb8c11124cde72e912c6)
