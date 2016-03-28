@@ -1,5 +1,5 @@
 Welcome to the webscraping wiki!
-This repository contains the Python code used to web scrape Twitter and   
+This repository contains the Python code used to web scrape Twitter and urbanfarming.org as well as links to analysis code in Google Earth Engine.   
 ...  
 
 CHIRPS Data:  [University of California - Santa Barbara](http://chg.geog.ucsb.edu/data/chirps)  
