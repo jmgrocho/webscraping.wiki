@@ -5,7 +5,8 @@ This repository contains the Python code used to web scrape Twitter and urbanfar
 CHIRPS Data:  [University of California - Santa Barbara](http://chg.geog.ucsb.edu/data/chirps)  
 MODIS Data:  [NASA] (http://modis.gsfc.nasa.gov/data/)
 
-Here are links to Google Earth Engine code:
+Here are links to Google Earth Engine code:    
+
 Extract CHIRPS time series values from points in script - 1x1:
 [Google Earth Engine](https://code.earthengine.google.com/df2d2211f7c057c5f07d682aae6f0a49)
 
